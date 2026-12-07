@@ -1,0 +1,9 @@
+{
+    "name": "DayPlanner",
+    "short_name": "DayPlanner",
+    "start_url": "./index.html",
+    "display": "standalone",
+    "background_color": "#f8f0e8",
+    "theme_color": "#d99aaa",
+    "description": "Organize seu dia com carinho!"
+}

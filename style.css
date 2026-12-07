@@ -1,0 +1,234 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f0e8;
+    margin: 0;
+    padding: 40px 20px;
+    color: #594b4b;
+}
+
+h1 {
+    color: #c77d91;
+    text-align: center;
+    font-size: 38px;
+}
+
+p {
+    text-align: center;
+}
+
+.tarefas {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 20px;
+    max-width: 550px;
+    margin: 30px auto;
+    box-shadow: 0 5px 20px #d8c5c533;
+}
+
+h2 {
+    color: #c77d91;
+}
+
+h3 {
+    color: #8c7771;
+}
+
+input {
+    padding: 12px;
+    border: 1px solid #ead5d5;
+    border-radius: 10px;
+    margin: 8px 0;
+    width: 100%;
+    font-size: 15px;
+}
+
+button {
+    background: #d99aaa;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+button:hover {
+    background: #c77d91;
+}
+
+li {
+    cursor: pointer;
+    padding: 13px;
+    margin: 10px 0;
+    background: #fbf2ef;
+    border-radius: 10px;
+}
+
+li.concluida {
+    text-decoration: line-through;
+    color: #a99a96;
+    opacity: 0.7;
+}
+
+#contador {
+    color: #c77d91;
+    font-weight: bold;
+}
+
+.cabecalho {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.cabecalho h1 {
+    color: #c77d91;
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.cabecalho p {
+    color: #8c7771;
+    font-size: 16px;
+}
+.calendario {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 20px;
+    max-width: 550px;
+    margin: 30px auto;
+    box-shadow: 0 5px 20px #d8c5c533;
+}
+
+.calendario h2 {
+    text-align: center;
+    color: #c77d91;
+}
+
+.mes {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.mes h3 {
+    color: #8c7771;
+    text-transform: capitalize;
+}
+
+.dias-semana,
+.dias-calendario {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    text-align: center;
+    gap: 8px;
+}
+
+.dias-semana span {
+    color: #c77d91;
+    font-weight: bold;
+    padding: 10px 0;
+}
+
+.dias-calendario span {
+    background: #fbf2ef;
+    padding: 12px 5px;
+    border-radius: 10px;
+    color: #594b4b;
+}
+
+.dias-calendario span:empty {
+    background: transparent;
+}
+.dias-calendario .hoje {
+    background: #d99aaa;
+    color: white;
+    font-weight: bold;
+    border: 2px solid #c77d91;
+}
+.metas {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 20px;
+    max-width: 550px;
+    margin: 30px auto;
+    box-shadow: 0 5px 20px #d8c5c533;
+}
+
+.metas h2 {
+    color: #c77d91;
+    text-align: center;
+}
+
+.metas button {
+    margin-top: 10px;
+}
+.habitos {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 20px;
+    max-width: 550px;
+    margin: 30px auto;
+    box-shadow: 0 5px 20px #d8c5c533;
+}
+
+.habitos h2 {
+    color: #c77d91;
+    text-align: center;
+}
+
+.habitos button {
+    margin-top: 10px;
+}
+.painel {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1150px;
+    margin: 30px auto;
+    align-items: start;
+}
+
+.painel > div {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+}
+
+@media (max-width: 650px) {
+    .painel {
+        grid-template-columns: 1fr;
+    }
+}
+.anotacoes {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 20px;
+    max-width: 550px;
+    margin: 30px auto;
+    box-shadow: 0 5px 20px #d8c5c533;
+}
+
+.anotacoes h2 {
+    color: #c77d91;
+    text-align: center;
+}
+
+.anotacoes textarea {
+    width: 100%;
+    min-height: 150px;
+    padding: 12px;
+    border: 1px solid #ead5d5;
+    border-radius: 10px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    resize: vertical;
+}
+
+.anotacoes button {
+    margin-top: 10px;
+}

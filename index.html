@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DayPlanner</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#d99aaa">
+</head>
+
+<body>
+
+    <header class="cabecalho">
+        <h1>DayPlanner ♡</h1>
+        <p id="saudacao">Bem-vinda ao seu planner!</p>
+        <p id="dataAtual"></p>
+        <p>Organize seu dia com carinho!</p>
+    </header>
+    <div class="painel">
+<div class="calendario">
+    <h2>Meu calendário ♡</h2>
+
+    <div class="mes">
+        <button onclick="mudarMes(-1)">❮</button>
+        <h3 id="mesAtual"></h3>
+        <button onclick="mudarMes(1)">❯</button>
+    </div>
+
+    <div class="dias-semana">
+        <span>Dom</span>
+        <span>Seg</span>
+        <span>Ter</span>
+        <span>Qua</span>
+        <span>Qui</span>
+        <span>Sex</span>
+        <span>Sáb</span>
+    </div>
+
+    <div id="diasCalendario" class="dias-calendario"></div>
+</div>
+    <div class="tarefas">
+        <h2>Minhas tarefas</h2>
+
+        <p id="contador">0 tarefas concluídas</p>
+
+        <input type="date" id="dataTarefa">
+
+        <input
+            type="text"
+            id="novaTarefa"
+            placeholder="Digite uma tarefa"
+        >
+
+        <button onclick="adicionarTarefa()">Adicionar</button>
+
+        <ul id="listaTarefas"></ul>
+    </div>
+<div class="metas">
+    <h2>Minhas metas do dia ♡</h2>
+
+    <input type="text" id="novaMeta" placeholder="Escreva uma meta">
+
+    <button onclick="adicionarMeta()">Adicionar meta</button>
+
+    <ul id="listaMetas"></ul>
+</div>
+<div class="habitos">
+    <h2>Meus hábitos ♡</h2>
+
+    <input type="text" id="novoHabito" placeholder="Digite um hábito">
+
+    <button onclick="adicionarHabito()">Adicionar hábito</button>
+
+    <ul id="listaHabitos"></ul>
+</div>
+<div class="anotacoes">
+    <h2>Minhas anotações ♡</h2>
+
+    <textarea id="textoAnotacoes" placeholder="Escreva suas ideias e lembretes..."></textarea>
+
+    <button onclick="salvarAnotacoes()">Salvar anotações</button>
+
+    <p id="mensagemAnotacoes"></p>
+</div>
+    </div>
+    <script src="script.js"></script>
+
+</body>
+</html>
